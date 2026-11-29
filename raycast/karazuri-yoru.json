@@ -1,0 +1,21 @@
+{
+  "author": "karazuri",
+  "authorUsername": "karazuri",
+  "version": "1",
+  "name": "karazuri Yoru",
+  "appearance": "dark",
+  "colors": {
+    "background": "#161514",
+    "backgroundSecondary": "#1A1918",
+    "text": "#D2CDBF",
+    "selection": "#2B3240",
+    "loader": "#8BA4C7",
+    "red": "#E0616A",
+    "orange": "#D9A273",
+    "yellow": "#D9BE8C",
+    "green": "#A3B58A",
+    "blue": "#8BA4C7",
+    "purple": "#B8A3D6",
+    "magenta": "#D49BA9"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "author": "karazuri",
+  "authorUsername": "karazuri",
+  "version": "1",
+  "name": "karazuri Umi",
+  "appearance": "dark",
+  "colors": {
+    "background": "#1A1A22",
+    "backgroundSecondary": "#1E1E27",
+    "text": "#E2DCC5",
+    "selection": "#2D3F5C",
+    "loader": "#82A8E8",
+    "red": "#F2616E",
+    "orange": "#F2A36B",
+    "yellow": "#E8C88A",
+    "green": "#A3C97A",
+    "blue": "#82A8E8",
+    "purple": "#C4A8F5",
+    "magenta": "#E08AA6"
+  }
+}

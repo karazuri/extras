@@ -1,0 +1,21 @@
+{
+  "author": "karazuri",
+  "authorUsername": "karazuri",
+  "version": "1",
+  "name": "karazuri Kami",
+  "appearance": "light",
+  "colors": {
+    "background": "#D2CCBC",
+    "backgroundSecondary": "#CDC7B6",
+    "text": "#292830",
+    "selection": "#B2BAC8",
+    "loader": "#2B497A",
+    "red": "#981F2E",
+    "orange": "#7B4116",
+    "yellow": "#674B0F",
+    "green": "#36561D",
+    "blue": "#2B497A",
+    "purple": "#523B83",
+    "magenta": "#7F3451"
+  }
+}
